@@ -22,8 +22,16 @@
     "InternalName": "KaySquadron",
     "AssemblyVersion": "2.0.0.0",
     "Description": "Grand Company (GC) Squadron Optimizer. Calculates attributes, success chances, and training recommendations for your barracks.",
-    "ApplicableRegions": ["CN", "KR", "Global"],
-    "Tags": ["squadron", "utility", "optimization"],
+    "ApplicableRegions": [
+      "CN",
+      "KR",
+      "Global"
+    ],
+    "Tags": [
+      "squadron",
+      "utility",
+      "optimization"
+    ],
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
     "LoadSync": false,
@@ -31,7 +39,9 @@
     "SupportsConfig": true,
     "RepoUrl": "https://github.com/Landelor/KaySquadron",
     "IconUrl": "https://raw.githubusercontent.com/Landelor/plugin-repo/main/images/KaySquadron/icon.png",
-    "ImageUrls": ["https://raw.githubusercontent.com/Landelor/plugin-repo/main/images/KaySquadron/icon.png"],
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/Landelor/plugin-repo/main/images/KaySquadron/icon.png"
+    ],
     "Punchline": "Turn your recruits into an elite unit.",
     "DownloadLinkInstall": "https://github.com/Landelor/plugin-repo/releases/download/KaySquadron-2.0.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Landelor/plugin-repo/releases/download/KaySquadron-2.0.0.0/latest.zip",
@@ -42,9 +52,9 @@
     "Author": "Aki",
     "Name": "StockTracker",
     "InternalName": "StockTracker",
-    "AssemblyVersion": "0.9.9.0",
+    "AssemblyVersion": "0.0.0.1-concurrencytest",
     "DalamudApiLevel": 15,
-    "LastUpdate": "1797129088",
+    "LastUpdate": "1797131313",
     "ApplicableVersion": "any",
     "Punchline": "Know which crafted items sold and need to be recrafted.",
     "Description": "Maintain one or more named lists of items you craft and sell, each with a target stock quantity. StockTracker watches the item's total market listing quantity across all of your retainers combined (via Allagan Tools, if installed) and automatically builds a 'needs recraft' list whenever a tracked item's total stock drops below its target - clearing it again once you restock. Optionally adds a right-click entry to the Crafting Log to add the selected recipe straight to a list (toggle in Settings). Export the needs-recraft list to Artisan's crafting list format via the clipboard, optionally expanded to include every sub-craft ingredient. Commands: /stocktracker, /st. Requires Allagan Tools (InventoryTools).",
@@ -52,8 +62,8 @@
     "IconUrl": "https://raw.githubusercontent.com/Landelor/plugin-repo/main/images/StockTracker/icon.png",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/Landelor/plugin-repo/releases/download/StockTracker-0.9.9.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Landelor/plugin-repo/releases/download/StockTracker-0.9.9.0/latest.zip"
+    "DownloadLinkInstall": "https://github.com/Landelor/plugin-repo/releases/download/StockTracker-0.0.0.1-concurrencytest/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Landelor/plugin-repo/releases/download/StockTracker-0.0.0.1-concurrencytest/latest.zip"
   },
   {
     "Author": "xan",
@@ -62,7 +72,10 @@
     "AssemblyVersion": "0.0.1.6",
     "Description": "Auto melds your gear",
     "ApplicableVersion": "any",
-    "Tags": ["melding", "automation"],
+    "Tags": [
+      "melding",
+      "automation"
+    ],
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
     "LoadSync": false,
