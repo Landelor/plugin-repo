@@ -52,9 +52,9 @@
     "Author": "Aki",
     "Name": "StockTracker",
     "InternalName": "StockTracker",
-    "AssemblyVersion": "0.9.9.1",
+    "AssemblyVersion": "0.9.9.2",
     "DalamudApiLevel": 15,
-    "LastUpdate": "1797132664",
+    "LastUpdate": "1797133529",
     "ApplicableVersion": "any",
     "Punchline": "Know which crafted items sold and need to be recrafted.",
     "Description": "Maintain one or more named lists of items you craft and sell, each with a target stock quantity. StockTracker watches the item's total market listing quantity across all of your retainers combined (via Allagan Tools, if installed) and automatically builds a 'needs recraft' list whenever a tracked item's total stock drops below its target - clearing it again once you restock. Optionally adds a right-click entry to the Crafting Log to add the selected recipe straight to a list (toggle in Settings). Export the needs-recraft list to Artisan's crafting list format via the clipboard, optionally expanded to include every sub-craft ingredient. Commands: /stocktracker, /st. Requires Allagan Tools (InventoryTools).",
@@ -62,8 +62,8 @@
     "IconUrl": "https://raw.githubusercontent.com/Landelor/plugin-repo/main/images/StockTracker/icon.png",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/Landelor/plugin-repo/releases/download/StockTracker-0.9.9.1/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Landelor/plugin-repo/releases/download/StockTracker-0.9.9.1/latest.zip"
+    "DownloadLinkInstall": "https://github.com/Landelor/plugin-repo/releases/download/StockTracker-0.9.9.2/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Landelor/plugin-repo/releases/download/StockTracker-0.9.9.2/latest.zip"
   },
   {
     "Author": "xan",
