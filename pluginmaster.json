@@ -69,7 +69,7 @@
     "Author": "xan",
     "Name": "Cope, Seethe, Meld",
     "InternalName": "CopeSeetheMeld",
-    "AssemblyVersion": "0.0.1.6",
+    "AssemblyVersion": "0.0.1.9",
     "Description": "Auto melds your gear",
     "ApplicableVersion": "any",
     "Tags": [
@@ -84,8 +84,9 @@
     "Punchline": "Why would you make a plugin for something you do once or twice an expansion?",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/Landelor/CopeSeetheMeld",
-    "DownloadLinkInstall": "https://github.com/Landelor/plugin-repo/releases/download/CopeSeetheMeld-0.0.1.6/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Landelor/plugin-repo/releases/download/CopeSeetheMeld-0.0.1.6/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Landelor/plugin-repo/releases/download/CopeSeetheMeld-0.0.1.6/latest.zip"
+    "DownloadLinkInstall": "https://github.com/Landelor/plugin-repo/releases/download/CopeSeetheMeld-0.0.1.9/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Landelor/plugin-repo/releases/download/CopeSeetheMeld-0.0.1.9/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Landelor/plugin-repo/releases/download/CopeSeetheMeld-0.0.1.9/latest.zip",
+    "LastUpdate": "1797133215"
   }
 ]
