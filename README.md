@@ -34,3 +34,4 @@ Each plugin's source lives in its own repo:
 See `docs/superpowers/specs/2026-12-13-plugin-repo-design.md` and
 `docs/superpowers/plans/2026-12-13-plugin-repo-plan.md` for the design and
 build plan behind this repo's automation.
+# conflict test 13 Dec 2026 11:08:22
