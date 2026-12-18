@@ -3,9 +3,9 @@
     "Author": "Aki",
     "Name": "AutoMarket",
     "InternalName": "AutoMarket",
-    "AssemblyVersion": "0.9.1.0",
+    "AssemblyVersion": "0.9.2.0",
     "DalamudApiLevel": 15,
-    "LastUpdate": "1797478137",
+    "LastUpdate": "1797574600",
     "ApplicableVersion": "any",
     "Punchline": "Plan a shopping list, travel efficiently, and buy live market listings.",
     "Description": "Compare Universalis listings, plan quantities and budgets, then use Lifestream to travel and purchase verified live listings.",
@@ -13,8 +13,8 @@
     "IconUrl": "https://raw.githubusercontent.com/Landelor/plugin-repo/main/images/AutoMarket/icon.png",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/Landelor/plugin-repo/releases/download/AutoMarket-0.9.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Landelor/plugin-repo/releases/download/AutoMarket-0.9.1.0/latest.zip"
+    "DownloadLinkInstall": "https://github.com/Landelor/plugin-repo/releases/download/AutoMarket-0.9.2.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Landelor/plugin-repo/releases/download/AutoMarket-0.9.2.0/latest.zip"
   },
   {
     "Author": "Landelor",
