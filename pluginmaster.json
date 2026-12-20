@@ -20,7 +20,7 @@
     "Author": "Landelor",
     "Name": "KaySquadron",
     "InternalName": "KaySquadron",
-    "AssemblyVersion": "2.2.0.0",
+    "AssemblyVersion": "2.2.1.0",
     "Description": "Grand Company (GC) Squadron Optimizer. Calculates attributes, success chances, and training recommendations for your barracks.",
     "ApplicableRegions": [
       "CN",
@@ -43,10 +43,10 @@
       "https://raw.githubusercontent.com/Landelor/plugin-repo/main/images/KaySquadron/icon.png"
     ],
     "Punchline": "Turn your recruits into an elite unit.",
-    "DownloadLinkInstall": "https://github.com/Landelor/plugin-repo/releases/download/KaySquadron-2.2.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Landelor/plugin-repo/releases/download/KaySquadron-2.2.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Landelor/plugin-repo/releases/download/KaySquadron-2.2.0.0/latest.zip",
-    "LastUpdate": "1797643453"
+    "DownloadLinkInstall": "https://github.com/Landelor/plugin-repo/releases/download/KaySquadron-2.2.1.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Landelor/plugin-repo/releases/download/KaySquadron-2.2.1.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Landelor/plugin-repo/releases/download/KaySquadron-2.2.1.0/latest.zip",
+    "LastUpdate": "1797742736"
   },
   {
     "Author": "Aki",
