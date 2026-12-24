@@ -21,7 +21,7 @@
     "Name": "KaySquadron",
     "InternalName": "KaySquadron",
     "AssemblyVersion": "2.2.1.0",
-    "Description": "Grand Company (GC) Squadron Optimizer. Calculates attributes, success chances, and training recommendations for your barracks.",
+    "Description": "This plugin has been replaced by SquadronSolver and is no longer recommended for new installs. Existing installations will continue to work, but please install SquadronSolver instead: https://github.com/Landelor/SquadronSolver",
     "ApplicableRegions": [
       "CN",
       "KR",
@@ -42,11 +42,12 @@
     "ImageUrls": [
       "https://raw.githubusercontent.com/Landelor/plugin-repo/main/images/KaySquadron/icon.png"
     ],
-    "Punchline": "Turn your recruits into an elite unit.",
+    "Punchline": "Replaced by SquadronSolver -- install that instead.",
     "DownloadLinkInstall": "https://github.com/Landelor/plugin-repo/releases/download/KaySquadron-2.2.1.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Landelor/plugin-repo/releases/download/KaySquadron-2.2.1.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/Landelor/plugin-repo/releases/download/KaySquadron-2.2.1.0/latest.zip",
-    "LastUpdate": "1797742736"
+    "LastUpdate": "1797742736",
+    "IsHide": true
   },
   {
     "Author": "Aki",
