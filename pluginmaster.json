@@ -117,7 +117,7 @@
       "https://raw.githubusercontent.com/Landelor/plugin-repo/main/images/SquadronSolver/icon.png"
     ],
     "Punchline": "Grand Company Squadron mission solver.",
-    "IsHide": true,
+    "IsHide": false,
     "DownloadLinkInstall": "https://github.com/Landelor/plugin-repo/releases/download/SquadronSolver.Dalamud-1.0.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Landelor/plugin-repo/releases/download/SquadronSolver.Dalamud-1.0.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/Landelor/plugin-repo/releases/download/SquadronSolver.Dalamud-1.0.0.0/latest.zip",
