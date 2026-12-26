@@ -94,7 +94,7 @@
     "Author": "Landelor",
     "Name": "SquadronSolver",
     "InternalName": "SquadronSolver.Dalamud",
-    "AssemblyVersion": "1.0.0.0",
+    "AssemblyVersion": "1.1.0.0",
     "Description": "Recommends a squadron team and training plan for a selected Grand Company mission, using a validated solver engine. Advisory and read-only only.",
     "ApplicableRegions": [
       "CN",
@@ -119,9 +119,9 @@
     ],
     "Punchline": "Grand Company Squadron mission solver.",
     "IsHide": false,
-    "DownloadLinkInstall": "https://github.com/Landelor/plugin-repo/releases/download/SquadronSolver.Dalamud-1.0.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Landelor/plugin-repo/releases/download/SquadronSolver.Dalamud-1.0.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Landelor/plugin-repo/releases/download/SquadronSolver.Dalamud-1.0.0.0/latest.zip",
-    "LastUpdate": "1798087383"
+    "DownloadLinkInstall": "https://github.com/Landelor/plugin-repo/releases/download/SquadronSolver.Dalamud-1.1.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Landelor/plugin-repo/releases/download/SquadronSolver.Dalamud-1.1.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Landelor/plugin-repo/releases/download/SquadronSolver.Dalamud-1.1.0.0/latest.zip",
+    "LastUpdate": "1798294813"
   }
 ]
