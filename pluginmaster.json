@@ -3,9 +3,9 @@
     "Author": "Aki",
     "Name": "AutoMarket",
     "InternalName": "AutoMarket",
-    "AssemblyVersion": "0.10.0.0",
+    "AssemblyVersion": "0.10.0.1",
     "DalamudApiLevel": 15,
-    "LastUpdate": "1798435632",
+    "LastUpdate": "1798605540",
     "ApplicableVersion": "any",
     "Punchline": "Plan a shopping list, travel efficiently, and buy live market listings.",
     "Description": "Compare Universalis listings, plan quantities and budgets, then use MappingTheRealm to travel and purchase verified live listings. Requires MappingTheRealm.",
@@ -13,8 +13,8 @@
     "IconUrl": "https://raw.githubusercontent.com/Landelor/plugin-repo/main/images/AutoMarket/icon.png",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/Landelor/plugin-repo/releases/download/AutoMarket-0.10.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Landelor/plugin-repo/releases/download/AutoMarket-0.10.0.0/latest.zip"
+    "DownloadLinkInstall": "https://github.com/Landelor/plugin-repo/releases/download/AutoMarket-0.10.0.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Landelor/plugin-repo/releases/download/AutoMarket-0.10.0.1/latest.zip"
   },
   {
     "Author": "Landelor",
